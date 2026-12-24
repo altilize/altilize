@@ -1,6 +1,6 @@
 ## [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=FFDA03&width=520&lines=uh+hi+everyone!+I'm+Moses;Embedded+Systems+%7C+Robotics+%7C+Computer+Vision)](https://git.io/typing-svg)
 
-### 👨‍💻 About Me
+### About Me
 
 ```python
 class Moses:
@@ -22,7 +22,7 @@ if __name__ == '__main__':
     print(me)
 ```
 
-### 📌 Featured Projects
+### Featured Projects
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -33,7 +33,7 @@ if __name__ == '__main__':
 | [AgriWand](https://github.com/altilize/AW-GOES-TO-JAPAN) | Handheld soil probe logging GPS-tagged NPK/pH/EC ([analysis dashboard](https://github.com/altilize/TERRA-CORE)) | Raspberry Pi, ESP32-S3, LVGL |
 | [TEKNOFEST Plant-Growth Chamber](https://github.com/altilize/R2C-goes-to-Turkey) | Climate-controlled growth chamber with a Jetson control UI | STM32, Jetson, PyQt |
 
-### 🧰 Tech Stack
+### Tech Stack
 
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="45" alt="C" />
@@ -56,14 +56,14 @@ if __name__ == '__main__':
   <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT" />
 </div>
 
-### 📈 GitHub Stats
+### GitHub Stats
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=altilize&locale=en&layout=compact&card_width=320&langs_count=6&theme=dracula" height="150" alt="Top languages" />
   <img src="https://streak-stats.demolab.com?user=altilize&locale=en&mode=daily&theme=dracula" height="150" alt="Streak stats" />
 </div>
 
-### 🔗 Connect With Me
+### Connect With Me
 
 <div align="center">
   <a href="https://linkedin.com/in/mosesjaguar">
